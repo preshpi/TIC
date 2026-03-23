@@ -1,0 +1,48 @@
+/* html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h3 {
+  color: blue;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: lightblue;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.flex-item {
+  width: 100px;
+  height: 50px;
+  background-color: blueviolet;
+  border-radius: 2px solid black;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-color: red;
+  }
+}
+
+@media (max-width: 390px) {
+  body {
+    background-color: green;
+  }
+
+  .flex-item {
+    width: 200px;
+    height: 30px;
+    background-color: rgb(43, 226, 83);
+    border-radius: 2px solid black;
+  }
+} */
